@@ -1,0 +1,5 @@
+{
+  "name": "SoloChef",
+  "description": "An AI-powered cooking app that generates perfectly portioned recipes for one person based on available ingredients.",
+  "requestFramePermissions": []
+}
